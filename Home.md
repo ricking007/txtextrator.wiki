@@ -6,16 +6,20 @@ referentes ao códigos de barra informados no documento txt.
 
 **O documento txt deve está organizado por linha, e cada código de barras em sua respectiva linha**
 
-### A estrutura da “./participantes.xlsx”
+### A estrutura das colunas da planilha “./participantes.xlsx” é a seguinte:
 
-`<th>Nº do pedido</th>
-                                        <th>Nome</th>
-                                        <th>Sobrenome</th>
-                                        <th>Email</th>
-                                        <th>Nº do código de barras</th>
-                                        <th>Celular</th>
-                                        <th>Sexo</th>
-                                        <th>Idade</th>
-                                        <th>Já fechou seu intercâmbio?</th>
-                                        <th>Qual sua expectativa para o E-DublinXP?</th>`
+<th>Nº do pedido</th>
+<th>Nome</th>
+<th>Sobrenome</th>
+<th>Email</th>
+<th>Nº do código de barras</th>
+<th>Celular</th>
+<th>Sexo</th>
+<th>Idade</th>
+<th>Já fechou seu intercâmbio?</th>
+<th>Qual sua expectativa para o E-DublinXP?</th>
+
+**OBS: qualquer mudança na ordem das colunas, ou no nome, implicará no mau funcionamento da aplicação**
+
+
 
