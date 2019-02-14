@@ -8,16 +8,16 @@ referentes ao códigos de barra informados no documento txt.
 
 ### A estrutura das colunas da planilha “./participantes.xlsx” é a seguinte:
 
-<th>Nº do pedido</th>
-<th>Nome</th>
-<th>Sobrenome</th>
-<th>Email</th>
-<th>Nº do código de barras</th>
-<th>Celular</th>
-<th>Sexo</th>
-<th>Idade</th>
-<th>Já fechou seu intercâmbio?</th>
-<th>Qual sua expectativa para o E-DublinXP?</th>
+Nº do pedido
+Nome;
+Sobrenome;
+Email;
+Nº do código de barras;
+Celular;
+Sexo;
+Idade;
+Já fechou seu intercâmbio?;
+Qual sua expectativa para o E-DublinXP?;
 
 **OBS: qualquer mudança na ordem das colunas, ou no nome, implicará no mau funcionamento da aplicação**
 
