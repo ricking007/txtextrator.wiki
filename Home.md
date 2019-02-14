@@ -21,5 +21,14 @@ Qual sua expectativa para o E-DublinXP?<br>
 
 **OBS: qualquer mudança na ordem das colunas, ou no nome, implicará no mau funcionamento da aplicação**
 
+A aplicação foi testada nos navegadores: Google Chrome, Mozilla Firefox e Edge. 
+
+
+
+
+
+Todos os direitos reservados
+ricardorick45@hotmail.com 
+
 
 
