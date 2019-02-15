@@ -27,7 +27,7 @@ A aplicação foi testada nos navegadores: Google Chrome, Mozilla Firefox e Edge
 
 
 
-Todos os direitos reservados
+Todos os direitos reservados © Kcollector
 ricardorick45@hotmail.com 
 
 
